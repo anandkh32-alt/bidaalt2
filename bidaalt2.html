@@ -1,0 +1,36 @@
+<html>
+    <head>
+<style>
+
+    body{
+        background-color: aquamarine;
+    }
+    a{
+        padding: 10px;
+        text-decoration: none;
+    }
+</style>
+    </head>
+
+    <body>
+        <h4>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</h4>
+        <a href="bidaalt1.html">Equal to 13</a>
+        <a href="bidaalt2.html">Total of 1 to b</a>
+        <a href="bidaalt3.html">Total of all digit 3</a><br>        
+        <input type="number" id="input"><br>
+        <button onclick="button()">1 to b</button>
+        <p id="p"></p>
+        <script>
+            function button(){
+            var b, i=0, s=0;
+            b=document.getElementById("input").value;
+            while(i<b){
+                i++;
+                s=s+i;
+
+            }
+            document.getElementById("p").innerHTML=s;
+            }
+        </script>
+    </body>
+</html>
